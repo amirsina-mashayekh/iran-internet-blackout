@@ -15,3 +15,6 @@ Here I share my thoughts about this disaster.
 - do not support or obey cruelty
 
 You are not alone. Many of us are tired, sad and angry. Unfortunately we cannot change much right now, but maybe a warm hug will make you feel a little better. 🫂
+
+## May 20, 2026
+I feel so angry tonight so I add a **"FUCK YOU BASTARDS!"** here for all morons I mentioned earlier.
